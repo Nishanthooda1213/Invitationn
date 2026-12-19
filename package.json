@@ -1,0 +1,25 @@
+{
+  "name": "villa-invitation",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build && node standalone.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "node test.mjs"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^5.3.1",
+    "@fontsource/great-vibes": "^5.2.5",
+    "@fontsource/pinyon-script": "^5.2.5",
+    "gsap": "^3.13.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "three": "^0.181.2"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.56.1",
+    "vite": "^7.3.1"
+  }
+}

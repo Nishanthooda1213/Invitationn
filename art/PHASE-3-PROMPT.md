@@ -1,0 +1,9 @@
+# Birthday still life
+
+[Birthday artwork](./birthday.png) · 1536 × 1024 · built-in OpenAI ImageGen tool · [WebP copy](../src/images/birthday.webp)
+
+The venue photograph is a separate, unmodified copy of the supplied [reference.jpeg](../src/images/reference.jpeg). The scratch texture and animated confetti are drawn in the browser.
+
+## Generation prompt
+
+Use case: photorealistic-natural. Create one high-end editorial photograph for a lakeside villa birthday invitation, landscape ratio 3:2. A luminous Italian lakeside villa terrace in late morning. A refined small ivory buttercream birthday cake on a porcelain pedestal with a fluted gold rim near the center on a sunlit cream table, tiny hand-piped scallops and delicate buttercream piping visible. Three slim lit pale gold taper birthday candles of slightly staggered heights on top. A fresh small blush pink garden rose on the cake. A few fine gold flakes on the icing. In the close foreground at the left edge a lavish cropped mass of realistic soft pink and pale blush roses in a cut crystal vase. To right a glimpse of a vintage clear stemmed glass and loose pale blue silk ribbon. Background softly out of focus but recognizable, carved white stone balustrade, deeply turquoise blue Lake Como, distant atmospheric blue mountains, a few terracotta roof villas. Bright dappled sunlight, fine realistic directional shadows, warm specular highlights, refined photographic color, shallow depth of field, tangible pastry and flowers, elegant, intimate and natural. 50 mm lens at seated height, frame the whole cake and candle flames comfortably INSIDE center two-thirds of picture, balanced candid editorial composition with some breathing room above. True photographed materials, refined and fresh. Full bleed single photo. No humans, no writing anywhere, no numerals, no text, no watermark, no graphic design, no borders, no illustrations, no collage.

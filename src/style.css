@@ -1,0 +1,30 @@
+@font-face {
+  font-family: "Pinyon Script";
+  src: url('@fontsource/pinyon-script/files/pinyon-script-latin-400-normal.woff2') format('woff2');
+  font-display: swap;
+}
+* { box-sizing:border-box }
+html,body,main,.stage { width:100%;height:100%;margin:0;overflow:hidden }
+body { background:#f6f3ef;color:#174052;overscroll-behavior:none }
+.stage { position:relative;isolation:isolate;user-select:none;-webkit-user-select:none }
+.hero {position:relative;width:100%;height:100%;isolation:isolate}
+.hero > canvas,.enter,.veil,.loader { display:block;position:absolute;inset:0;width:100%;height:100% }
+button { font:inherit;color:inherit;border:none;background:none;padding:0;cursor:pointer;touch-action:manipulation;-webkit-tap-highlight-color:transparent }
+button:focus-visible { outline:3px solid #084a64;outline-offset:4px }
+.enter:focus-visible { outline:3px solid white;outline-offset:-7px;box-shadow:inset 0 0 0 9px #1750698c }
+.control { position:absolute;width:42px;height:42px;display:grid;place-items:center;background:rgba(252,253,251,.81);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-radius:50%;border:1px solid #ffffff91;
+  box-shadow:0 2px 14px #15445a1a;transition:background .25s,transform .25s }
+.control svg { width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:1.55;stroke-linecap:round;stroke-linejoin:round }
+.sound { right:calc(env(safe-area-inset-right) + clamp(16px,2.3vw,36px));top:calc(env(safe-area-inset-top) + clamp(16px,2.3vw,36px)) }
+.replay { left:calc(env(safe-area-inset-left) + clamp(16px,2.3vw,36px));top:calc(env(safe-area-inset-top) + clamp(16px,2.3vw,36px));animation:appear .65s both }
+@media(hover:hover) { .control:hover { background:#fff;transform:scale(1.06) } }
+.control:active { transform:scale(.94) }
+.veil { background:#f6f3ef;opacity:0;transition:opacity .42s ease;pointer-events:none }
+.returning .veil,.loading .veil,.error .veil { opacity:1;pointer-events:auto;transition-duration:.3s }
+.loader { display:grid;place-content:center;text-align:center;font:clamp(36px,5vw,66px)/1.5 "Pinyon Script",cursive;animation:appear 1s both .16s }
+.error .loader { font:18px/2 Georgia,serif }
+.error button { text-decoration:underline }
+.sr-only { position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden;white-space:nowrap }
+@keyframes appear { from { opacity:0 } to { opacity:1 } }
+@media(prefers-reduced-motion:reduce){*,*::before,*::after {transition:none!important;animation:none!important}}

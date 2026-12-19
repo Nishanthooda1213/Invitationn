@@ -1,0 +1,14 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Villa Invitation//Birthday//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:birthday-20261225T053000Z@villa-invitation.local
+DTSTAMP:20261219T152512Z
+DTSTART:20261225T053000Z
+SUMMARY:Pinki’s Birthday Party
+LOCATION:Daddy's Buoi Cafe\, Main\, Alipur Rd\, Bhorgarh\, Narela\, Delhi\,
+  110040\, India
+DESCRIPTION:Friday\, December 25\, 2026 at 11:00 AM IST
+END:VEVENT
+END:VCALENDAR
